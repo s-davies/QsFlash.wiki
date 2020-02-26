@@ -73,7 +73,7 @@ folder\_id|integer|not null, indexed unique with set\_id
 id|integer|not null, primary key
 name|string|not null, indexed, unique
 description|text| 
-member\_moderation|boolean| 
+member\_moderation|boolean|not null
 owner\_id|integer|not null, indexed
 join\_link|string|not null
 created\_at|datetime|not null
