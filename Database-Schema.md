@@ -1,4 +1,4 @@
-# Database Schema (Work in Progress)
+# Database Schema
 
 ## `users`
 **column name**|**data type**|**details**
