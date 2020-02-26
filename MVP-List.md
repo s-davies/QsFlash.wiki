@@ -1,6 +1,7 @@
 # MVP List
 QsFlash, a Quizlet clone, is a study application that enables users to create virtual flashcards and access other users' flashcard sets. Through the use of interactive learning games and peer-to-peer collaboration, QsFlash provides an easy and convenient replacement for the old-fashioned paper flashcard.
 
+## Required
 **1. Host site on Heroku**
 
 **2. Create/Edit/Delete user (student or teacher), login**
@@ -14,29 +15,36 @@ QsFlash, a Quizlet clone, is a study application that enables users to create vi
 * Bonus: the definition field of a flashcard form can dynamically suggest an appropriate definition for the provided term
 * Bonus: the image upload of a flashcard form can search all images on the site and suggest an appropriate image for the provided term
 
-**4. Create/Edit/Delete folders for a user's flashcard sets**
-* a user can organize their flashcard sets into folders
-
-**5. Study flashcards**
+**4. Study flashcards**
 * a user can flip through a flashcard set, and the set will remember their progress
 * a user can view all their most recently studied sets, including sets they made and sets they studied that were made by other users
 * a user can use an interactive testing tool that tracks which cards the user has mastered
 * a user can rate a flashcard set
 
-**6. Search flashcards**
+**5. Search flashcards**
 * a user can search all public flashcard sets by name and popularity
 
-**7. Create classes**
+**6. Production README**
+
+## Bonus
+**7. Create/Edit/Delete folders for a user's flashcard sets**
+* a user can organize their flashcard sets into folders
+
+**8. Create classes**
 * a user can create a class that other users can join
 * a user can change class accessibility(who can add/delete sets, who can add members to the class)
 * a user can join a class via a join invitation link or through request/accept
 * a class belongs to a school, and user's can search for a class by class name or by school name
 
-**8. Add topics and categories **
+**9. Add topics and categories**
 * a flashcard set can be assigned a topic and further sub-categories based on the content of the cards
 * a user can browse topics and categories for flashcard sets
 
-**9. Play games**
-* a user can play a matching game to study terms
+**10. Play games**
+* a user can play a drag-and-drop matching game to study terms
 * a game can keep track of correct and incorrect answers and recommend cards for a user to study
 * a game can keep a leaderboard of the most proficient users
+
+**11. Tag Diagrams**
+* a user can upload a diagram image and attach tags on specific points of the image
+* tagged image locations will connect with corresponding flashcards
