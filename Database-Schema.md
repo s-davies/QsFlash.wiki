@@ -14,3 +14,17 @@ night\_mode|boolean|not null
 school\_id|integer| 
 created\_at|datetime|not null
 updated\_at|datetime|not null
+
+## Sets
+**column name**|**data type**|**details**
+-----|-----|-----
+id|integer|not null, primary key
+title|string|not null
+description|string|not null
+visibility|string|not null
+editability|string|not null
+view\_password\_digest|string| 
+edit\_password\_digest|string| 
+progress|integer|not null
+created\_at|datetime|not null
+updated\_at|datetime|not null
