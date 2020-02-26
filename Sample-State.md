@@ -22,6 +22,7 @@
         visibility: "certain classes",
         editability: "just me",
         progress: 10,
+        ownerId: 1,
         createdAt: 20190906120001,
         updatedAt: 20190907120001       
       }
