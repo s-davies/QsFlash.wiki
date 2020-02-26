@@ -46,22 +46,34 @@
     },
     folders: {
       1: {
-                
+        id: 1,
+        name: "Biology 101",
+        description: "study sets for biology",
+        owner_id: 1     
       }
     },
     folder_sets: {
       1: {
-                
+        id: 1,
+        set_id: 1,
+        folder_id: 1    
       }
     },
     classes: {
       1: {
-                
+        id: 1,
+        name: "Mr. Random's Chemistry Class",
+        description: "Teaching the basics of chemistry",
+        member_moderation: false,
+        owner_id: 1,
+        join_link: "http://qsflash.com/sajfn20adsf       
       }
     },
     class_members: {
       1: {
-                
+        id: 1,
+        member_id: 1,
+        class_id: 1      
       }
     },
     schools: {
