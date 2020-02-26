@@ -1,4 +1,4 @@
-Welcome to the memoRISE wiki!
+Welcome to the memoRISE (Quizlet Clone) wiki!
 
 # memoRISE Design Documents
 
