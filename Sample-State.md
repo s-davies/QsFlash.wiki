@@ -1,6 +1,6 @@
-= Sample State (Work in Progress)
+# Sample State (Work in Progress)
 
-{
+\\\javascript...{
   entities: {
     users: {
       1: {
@@ -78,7 +78,11 @@
     },
     schools: {
       1: {
-                
+        id: 1,
+        name: "Test School",
+        city: "Nowhere",
+        state: "Alaska",
+        country: "United States"       
       }
     },
   },
