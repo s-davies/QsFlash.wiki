@@ -5,27 +5,38 @@ QsFlash, a Quizlet clone, is a study application that enables users to create vi
 
 **2. Create/Edit/Delete user (student or teacher), login**
 * a user can sign up, sign in, and sign out
-* a user can edit their account settings
+* a user can edit their account settings (Bonus: night-mode setting)
 
 **3. Create/Edit/Delete new flashcard sets**
 * a user can create/edit/delete flashcard sets, composed of individual flashcards
 * a user can copy another user's flashcard set as a template to make their own set
+* Bonus: the term field of a flashcard form can dynamically suggest a list of the most popular terms
+* Bonus: the definition field of a flashcard form can dynamically suggest an appropriate definition for the provided term
+* Bonus: the image upload of a flashcard form can search all images on the site and suggest an appropriate image for the provided term
 
-**4. Create/Edit/Delete Folders for a user's flashcard sets**
+**4. Create/Edit/Delete folders for a user's flashcard sets**
 * a user can organize their flashcard sets into folders
 
 **5. Study flashcards**
 * a user can flip through a flashcard set, and the set will remember their progress
 * a user can view all their most recently studied sets, including sets they made and sets they studied that were made by other users
 * a user can use an interactive testing tool that tracks which cards the user has mastered
+* a user can rate a flashcard set
 
 **6. Search flashcards**
 * a user can search all public flashcard sets by name and popularity
 
-**5. A user can create classes **
+**7. Create classes**
 * a user can create a class that other users can join
 * a user can change class accessibility(who can add/delete sets, who can add members to the class)
 * a user can join a class via a join invitation link or through request/accept
 * a class belongs to a school, and user's can search for a class by class name or by school name
 
-**6. **
+**8. Add topics and categories **
+* a flashcard set can be assigned a topic and further sub-categories based on the content of the cards
+* a user can browse topics and categories for flashcard sets
+
+**9. Play games**
+* a user can play a matching game to study terms
+* a game can keep track of correct and incorrect answers and recommend cards for a user to study
+* a game can keep a leaderboard of the most proficient users
