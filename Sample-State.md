@@ -8,10 +8,10 @@
         id: 1,
         username: "test_user1",
         email: "test@gmail.com",
-        account_type: "teacher",
-        status_level: "plus",
-        night_mode: false,
-        school_id: 1        
+        accountType: "teacher",
+        statusLevel: "plus",
+        nightMode: false,
+        schoolId: 1        
       }
     },
     sets: {
@@ -22,15 +22,15 @@
         visibility: "certain classes",
         editability: "just me",
         progress: 10,
-        created_at: 20190906120001,
-        updated_at: 20190907120001       
+        createdAt: 20190906120001,
+        updatedAt: 20190907120001       
       }
     },
     ratings: {
       1: {
         id: 1,
-        rater_id: 1,
-        set_id: 1,
+        raterId: 1,
+        setId: 1,
         value: 5     
       }
     },
@@ -41,8 +41,8 @@
         definition: "this is a test term",
         order: 1,
         starred: true,
-        correctness_count: -1,
-        set_id: 1
+        correctnessCount: -1,
+        setId: 1
       }
     },
     folders: {
@@ -50,14 +50,14 @@
         id: 1,
         name: "Biology 101",
         description: "study sets for biology",
-        owner_id: 1     
+        ownerId: 1     
       }
     },
     folder_sets: {
       1: {
         id: 1,
-        set_id: 1,
-        folder_id: 1    
+        setId: 1,
+        folderId: 1    
       }
     },
     classes: {
@@ -65,16 +65,16 @@
         id: 1,
         name: "Mr. Random's Chemistry Class",
         description: "Teaching the basics of chemistry",
-        member_moderation: false,
-        owner_id: 1,
-        join_link: "http://qsflash.com/sajfn20adsf       
+        memberModeration: false,
+        ownerId: 1,
+        joinLink: "http://qsflash.com/sajfn20adsf       
       }
     },
     class_members: {
       1: {
         id: 1,
-        member_id: 1,
-        class_id: 1      
+        memberId: 1,
+        classId: 1      
       }
     },
     schools: {
