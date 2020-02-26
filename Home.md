@@ -1,4 +1,4 @@
-Welcome to the QsFlash (Quizlet Clone) wiki!
+Welcome to the QsFlash ([Quizlet](https://quizlet.com/) Clone) wiki!
 
 # QsFlash Design Documents
 
