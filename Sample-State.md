@@ -70,7 +70,7 @@
         joinLink: "http://qsflash.com/sajfn20adsf       
       }
     },
-    class_members: {
+    class_memberships: {
       1: {
         id: 1,
         memberId: 1,
