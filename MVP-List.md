@@ -11,6 +11,7 @@ QsFlash, a Quizlet clone, is a study application that enables users to create vi
 **3. Create/Edit/Delete new flashcard sets**
 * a user can create/edit/delete flashcard sets, composed of individual flashcards
 * a user can copy another user's flashcard set as a template to make their own set
+* a user can change visibility/editability of flashcards (public, private, certain classes only, password protected)
 * Bonus: the term field of a flashcard form can dynamically suggest a list of the most popular terms
 * Bonus: the definition field of a flashcard form can dynamically suggest an appropriate definition for the provided term
 * Bonus: the image upload of a flashcard form can search all images on the site and suggest an appropriate image for the provided term
@@ -21,14 +22,16 @@ QsFlash, a Quizlet clone, is a study application that enables users to create vi
 * a user can use an interactive testing tool that tracks which cards the user has mastered
 * a user can rate a flashcard set
 
-**5. Search flashcards**
-* a user can search all public flashcard sets by name and popularity
+**5. Create/Edit/Delete folders for a user's flashcard sets**
+* a user can organize their flashcard sets into folders
 
-**6. Production README**
+**6. Search flashcards**
+* a user can search all public flashcard sets by name
+* search results can be sorted and filtered (most recent, most studied, etc.)
+
+**7. Production README**
 
 ## Bonus
-**7. Create/Edit/Delete folders for a user's flashcard sets**
-* a user can organize their flashcard sets into folders
 
 **8. Create classes**
 * a user can create a class that other users can join
