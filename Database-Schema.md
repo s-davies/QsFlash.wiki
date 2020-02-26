@@ -35,6 +35,7 @@ updated\_at|datetime|not null
 id|integer|not null, primary key
 rater\_id|integer|not null, indexed unique with set\_id
 set\_id|integer|not null, indexed unique with rater\_id
+value|integer|not null
 
 ## cards
 **column name**|**data type**|**details**
