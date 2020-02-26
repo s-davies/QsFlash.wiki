@@ -1,4 +1,4 @@
-# Sample State (Work in Progress)
+= Sample State (Work in Progress)
 
 {
   entities: {
