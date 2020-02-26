@@ -56,7 +56,7 @@
 `id`|integer|not null, primary key
 `name`|string|not null, indexed with `owner_id` unique
 `description`|text| 
-`owner_id`|integer|not null, indexed wih name unique, indexed
+`owner_id`|integer|not null, indexed with `name` unique, indexed
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
