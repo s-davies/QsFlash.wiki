@@ -21,18 +21,25 @@
         description: "a test set",
         visibility: "certain classes",
         editability: "just me",
-        progress: 10,
         ownerId: 1,
         createdAt: 20190906120001,
         updatedAt: 20190907120001       
       }
     },
+    setStudies: {
+      1: {
+        id: 1,
+        progress: 10,
+        setId: 1,
+        studierId: 1,       
+      }
+    },
     ratings: {
       1: {
         id: 1,
+        value: 5,
         raterId: 1,
-        setId: 1,
-        value: 5     
+        setId: 1     
       }
     },
     cards: {
@@ -42,8 +49,15 @@
         definition: "this is a test term",
         order: 1,
         starred: true,
-        correctnessCount: -1,
         setId: 1
+      }
+    },
+    cardStudies: {
+      1: {
+        id: 1,
+        correctness_count: -1,
+        cardId: 1,
+        studierId: 1,       
       }
     },
     folders: {
