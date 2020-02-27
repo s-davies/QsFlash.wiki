@@ -48,6 +48,17 @@
 * `studier_id` references `users`
 * index on `[:set_id, :studier_id], unique: true`
 
+## `ratings`
+**column name**|**data type**|**details**
+-----|-----|-----
+`id`|integer|not null, primary key
+`value`|integer|not null
+`set_id`|integer|not null, indexed unique with `rater_id`, foreign key
+`rater_id`|integer|not null, indexed unique with `set_id`, foreign key
+* `set_id` references `sets`
+* `rater_id` references `users`
+* index on `[:set_id, :rater_id], unique: true`
+
 ## `cards`
 **column name**|**data type**|**details**
 -----|-----|-----
