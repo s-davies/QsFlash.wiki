@@ -37,14 +37,6 @@
 * `owner_id` references `users`
 * index on `owner_id`
 
-## `sets`
-**column name**|**data type**|**details**
------|-----|-----
-`id`|integer|not null, primary key
-`title`|string|not null
-`description`|string|not null
-`visibility`|string|not null
-
 ## `set_studies`
 **column name**|**data type**|**details**
 -----|-----|-----
