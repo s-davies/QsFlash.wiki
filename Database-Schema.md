@@ -23,20 +23,28 @@
 `description`|string|not null
 `visibility`|string|not null
 `editability`|string|not null
-`view_password_digest`|string| 
-`edit_password_digest`|string| 
+`view_password_digest`|string|allows users with password to view set
+`edit_password_digest`|string|allows users with password to edit set
 `progress`|integer|not null
 `owner_id`|integer|not null, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 
-## `ratings`
+## `sets`
 **column name**|**data type**|**details**
 -----|-----|-----
 `id`|integer|not null, primary key
-`rater_id`|integer|not null, indexed unique with `set_id`, foreign key
-`set_id`|integer|not null, indexed unique with `rater_id`, foreign key
-`value`|integer|not null
+`title`|string|not null
+`description`|string|not null
+`visibility`|string|not null
+
+## `set_studies`
+**column name**|**data type**|**details**
+-----|-----|-----
+`id`|integer|not null, primary key
+`progress`|integer|not null
+`set_id`|integer|not null, indexed unique with `studier_id`, foreign key
+`studier_id`|integer|not null, indexed unique with `set_id`, foreign key
 
 ## `cards`
 **column name**|**data type**|**details**
@@ -45,11 +53,18 @@
 `term`|text|not null
 `definition`|text|not null
 `order`|integer|not null
-`starred`|boolean|not null
-`correctness_count`|integer|not null
+`starred`|boolean|not null 
 `set_id`|integer|not null, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+
+## `card_studies`
+**column name**|**data type**|**details**
+-----|-----|-----
+`id`|integer|not null, primary key
+`correctness_count`|integer|not null
+`card_id`|integer|not null, indexed unique with `studier_id`, foreign key
+`studier_id`|integer|not null, indexed unique with `set_id`, foreign key
 
 ## `folders`
 **column name**|**data type**|**details**
@@ -93,5 +108,5 @@
 `id`|integer|not null, primary key
 `name`|string|not null
 `city`|string|not null
-`state`|string|not null
+`state`|string|
 `country`|string|not null
