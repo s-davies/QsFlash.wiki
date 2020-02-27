@@ -19,6 +19,7 @@
 * index on `email, unique true`
 * index on `session_token, unique true`
 * index on `school_id`
+
 ## `sets`
 **column name**|**data type**|**details**
 -----|-----|-----
@@ -30,9 +31,11 @@
 `view_password_digest`|string|allows users with password to view set
 `edit_password_digest`|string|allows users with password to edit set
 `progress`|integer|not null
-`owner_id`|integer|not null, foreign key
+`owner_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+* `owner_id` references `users`
+* index on `owner_id`
 
 ## `sets`
 **column name**|**data type**|**details**
@@ -49,6 +52,9 @@
 `progress`|integer|not null
 `set_id`|integer|not null, indexed unique with `studier_id`, foreign key
 `studier_id`|integer|not null, indexed unique with `set_id`, foreign key
+* `set_id` references `sets`
+* `studier_id` references `users`
+* index on `[:set_id, :studier_id], unique: true`
 
 ## `cards`
 **column name**|**data type**|**details**
@@ -58,9 +64,11 @@
 `definition`|text|not null
 `order`|integer|not null
 `starred`|boolean|not null 
-`set_id`|integer|not null, foreign key
+`set_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+* `set_id` references `sets`
+* index on `set_id`
 
 ## `card_studies`
 **column name**|**data type**|**details**
@@ -69,16 +77,21 @@
 `correctness_count`|integer|not null
 `card_id`|integer|not null, indexed unique with `studier_id`, foreign key
 `studier_id`|integer|not null, indexed unique with `set_id`, foreign key
+* `card_id` references `cards`
+* `studier_id` references `users`
+* index on `[:card_id, :studier_id], unique: true`
 
 ## `folders`
 **column name**|**data type**|**details**
 -----|-----|-----
 `id`|integer|not null, primary key
-`name`|string|not null, indexed with `owner_id` unique
+`name`|string|not null
 `description`|text| 
-`owner_id`|integer|not null, indexed with `name` unique, indexed, foreign key
+`owner_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+* `owner_id` references `users`
+* index on `owner_id`
 
 ## `folder_sets`
 **column name**|**data type**|**details**
@@ -86,6 +99,9 @@
 `id`|integer|not null, primary key
 `set_id`|integer|not null, indexed unique with `folder_id`, foreign key
 `folder_id`|integer|not null, indexed unique with `set_id`, foreign key
+* `set_id` references `sets`
+* `folder_id` references `folders`
+* index on `[:set_id, :folder_id], unique: true`
 
 ## `classes`
 **column name**|**data type**|**details**
@@ -98,6 +114,8 @@
 `join_link`|string|not null
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
+* `owner_id` references `users`
+* index on `owner_id`
 
 ## `class_memberships`
 **column name**|**data type**|**details**
@@ -105,6 +123,9 @@
 `id`|integer|not null, primary key
 `member_id`|integer|not null, indexed unique with `class_id`, foreign key
 `class_id`|integer|not null, indexed unique with `user_id`, foreign key
+* `member_id` references `users`
+* `class_id` references `classes`
+* index on `[:member_id, :class_id], unique: true`
 
 ## `schools`
 **column name**|**data type**|**details**
