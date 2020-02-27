@@ -44,5 +44,7 @@ The following routes, defined in `App`, will render components below `NavBar`:
   * `FlashCards`
 * `/:setId/learn`
   * `Learn`
-* `/:setId/learn`
-  * `Learn`
+* `/subject`
+  * `SearchSplash`
+* `/subject/:searchTerm`
+  * `Search`
