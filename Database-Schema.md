@@ -88,13 +88,13 @@
 **column name**|**data type**|**details**
 -----|-----|-----
 `id`|integer|not null, primary key
-`name`|string|not null
+`name`|string|not null, indexed unique with `owner_id`
 `description`|text| 
-`owner_id`|integer|not null, indexed, foreign key
+`owner_id`|integer|not null, indexed unique with `name`, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 * `owner_id` references `users`
-* index on `owner_id`
+* index on `[:name, :owner_id], unique: true`
 
 ## `folder_sets`
 **column name**|**data type**|**details**
