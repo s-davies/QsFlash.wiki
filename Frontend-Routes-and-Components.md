@@ -1,4 +1,4 @@
-# Frontend Routes and Components
+# Frontend Routes and Components (Not Finished)
 
 The components are organized as follows:
 
@@ -10,27 +10,50 @@ The components are organized as follows:
 The following routes, defined in `App`, will render components below `NavBar`:
 * `/`
   * `Splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
 * `/goodbye`
   * `LogoutSplash`
 * `/latest`
+  * `Sidebar`
   * `Home`
+    * `LargeSetItem`
 * `/settings`
-  * `SettingsForm`
-* `/login`
-  * `SessionForm`
+  * `Sidebar`
+  * `SchoolInfoForm`
+  * `ProfilePic`
+  * `NightMode`
+  * `AccountType`
+  * `UpdateCredentialsForm`
 * `/:username`
+  * `Sidebar`
+  * `UserHeader`
   * `CreatedSets`
+    * `SmallSetItem`
 * `/:username/recent`
+  * `Sidebar`
+  * `UserHeader`
   * `RecentSets`
+    * `SmallSetItem`
 * `/:username/studied`
+  * `UserHeader`
   * `StudiedSets`
+    * `MediumSetItem`
 * `/:username/folders`
+  * `Sidebar`
+  * `UserHeader`
   * `Folders`
+    * `FolderItem`
+* `/:username/folders/:name/sets`
+  * `Sidebar`
+  * `FolderHeader`
+  * `Folders`
+    * `LargeSetItem`
 * `/:username/classes`
+  * `Sidebar`
+  * `ClassHeader`
+  * `Classes`
+    * `SmallSetItem`
+* `/class/:id/sets`
+  * `UserHeader`
   * `Classes`
 * `/add-class`
   * `ClassForm`
