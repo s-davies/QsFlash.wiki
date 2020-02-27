@@ -11,10 +11,14 @@
 `account_type`|string|not null
 `status_level`|string| 
 `night_mode`|boolean|not null
-`school_id`|integer|foreign key
+`school_id`|integer|foreign key, indexed
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
-
+* `school_id` references `schools`
+* index on `username, unique true`
+* index on `email, unique true`
+* index on `session_token, unique true`
+* index on `school_id`
 ## `sets`
 **column name**|**data type**|**details**
 -----|-----|-----
