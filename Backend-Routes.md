@@ -26,6 +26,7 @@
 * `PATCH /api/set_studies/:id` - edit progress
 
 ### `ratings`
+
 ### `cards`
 ### `card_studies`
 ### `folders`
