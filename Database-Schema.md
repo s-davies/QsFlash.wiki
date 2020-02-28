@@ -77,6 +77,7 @@
 -----|-----|-----
 `id`|integer|not null, primary key
 `correctness_count`|integer|not null
+`mastery_count`|integer|not null
 `card_id`|integer|not null, indexed unique with `studier_id`, foreign key
 `studier_id`|integer|not null, indexed unique with `set_id`, foreign key
 * `card_id` references `cards`
