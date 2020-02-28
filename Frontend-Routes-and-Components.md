@@ -5,6 +5,7 @@ The components are organized as follows:
 * `Root`
   * `App`
     * `NavBar`
+      * `SessionForm`
     * `MainComponent`
 
 The following routes, defined in `App`, will render components below `NavBar`:
@@ -13,50 +14,70 @@ The following routes, defined in `App`, will render components below `NavBar`:
 * `/goodbye`
   * `LogoutSplash`
 * `/latest`
-  * `Sidebar`
   * `Home`
+    * `Sidebar`
     * `LargeSetItem`
 * `/settings`
-  * `Sidebar`
-  * `SchoolInfoForm`
-  * `ProfilePic`
-  * `NightMode`
-  * `AccountType`
-  * `UpdateCredentialsForm`
+  * `Settings`
+    * `Sidebar`
+    * `SchoolInfoForm`
+    * `ProfilePic`
+    * `NightMode`
+    * `AccountType`
+    * `UpdateCredentialsForm`
 * `/:username`
-  * `Sidebar`
-  * `UserHeader`
   * `CreatedSets`
+    * `Sidebar`
+    * `UserHeader`
+    * `FilterSearch`
     * `SmallSetItem`
 * `/:username/recent`
-  * `Sidebar`
-  * `UserHeader`
   * `RecentSets`
+    * `Sidebar`
+    * `UserHeader`
+    * `FilterSearch`
     * `SmallSetItem`
 * `/:username/studied`
-  * `UserHeader`
   * `StudiedSets`
+    * `Sidebar`
+    * `UserHeader`
+    * `FilterSearch`
     * `MediumSetItem`
 * `/:username/folders`
-  * `Sidebar`
-  * `UserHeader`
   * `Folders`
+    * `Sidebar`
+    * `UserHeader`
+    * `FilterSearch`
     * `FolderItem`
-* `/:username/folders/:name/sets`
-  * `Sidebar`
-  * `FolderHeader`
-  * `Folders`
+* `/:username/folders/:folderName/sets`
+  * `FoldersAll`
+    * `Sidebar`
+    * `FolderHeader`
+    * `FilterSearch`
     * `LargeSetItem`
 * `/:username/classes`
-  * `Sidebar`
-  * `ClassHeader`
   * `Classes`
+    * `Sidebar`
+    * `UserHeader`
+    * `FilterSearch`
     * `SmallSetItem`
-* `/class/:id/sets`
-  * `UserHeader`
-  * `Classes`
+* `/class/:id`
+  * `ClassSets`
+    * `Sidebar`
+    * `ClassHeader`
+    * `FilterSearch`
+    * `LargeSetItem`
+* `/class/:id/members`
+  * `ClassMembers`
+    * `Sidebar`
+    * `ClassHeader`
+    * `FilterSearch`
+    * `UserItem`
 * `/add-class`
-  * `ClassForm`
+  * `AddClass`
+    * `FilterSearch`
+    * `ClassForm`
+    * `ClassItem`
 * `/create-set`
   * `SetForm`
 * `/:setId/edit`
