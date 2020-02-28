@@ -15,7 +15,7 @@
 * `DELETE /api/session` - log out
 
 ### `sets`
-* `GET /api/sets` - gets all sets to display in a list
+* `GET /api/sets` - gets all sets to display in a list (filtered by data/params)
 * `GET /api/sets/:id` - gets set info to display on user pages and in `SetItem` components
 * `POST /api/sets` - create set
 * `PATCH /api/sets/:id` - edit set
@@ -33,7 +33,7 @@
 * `PATCH /api/sets/:set_id/ratings/:id` - update a rating for a set
 
 ### `cards`
-* `GET /api/cards` - get all cards to display in list
+* `GET /api/cards` - get all cards to display in list (filtered by data/params)
 * `GET /api/cards/:id` - get card to display when studying
 * `POST /api/cards` - create card
 * `PATCH /api/cards/:id` - edit card
@@ -50,7 +50,7 @@
 * `PATCH /api/cards/:card_id/card_stars/:id` - edit card's starred status
 
 ### `folders`
-* `GET /api/folders` - get all folders to display in list
+* `GET /api/folders` - get all folders to display in list (filtered by data/params)
 * `GET /api/folders/:id` - get folder to display in folder header
 * `POST /api/folders` - create folder
 * `PATCH /api/folders/:id` - edit folder title and description
@@ -63,5 +63,18 @@
 * `DELETE /api/folder_sets/:id` - remove a set from a folder
 
 ### `classes`
+* `GET /api/classes` - get all classes to display in list (filtered by data/params)
+* `GET /api/classes/:id` - get class to display in class header
+* `POST /api/classes` - create class
+* `PATCH /api/classes/:id` - edit class settings
+* `DELETE /api/classes/:id` - delete class
+
 ### `class_memberships`
+* `GET /api/classes/:class_id/class_memberships` - display all classes for a user in a list
+* `POST /api/classes/:class_id/class_memberships` - add a user to a class
+* `DELETE /api/class_memberships/:id` - remove a user from a class
+
 ### `schools`
+* `GET /api/schools` - get all schools to display in search list
+* `GET /api/schools/:id` - get school to display in class item
+* `POST /api/schools` - create school
