@@ -1,4 +1,4 @@
-# Frontend Routes and Components (Not Finished)
+# Frontend Routes and Components
 
 The components are organized as follows:
 
