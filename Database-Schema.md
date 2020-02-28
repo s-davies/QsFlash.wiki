@@ -66,7 +66,6 @@
 `term`|text|not null
 `definition`|text|not null
 `order`|integer|not null
-`starred`|boolean|not null 
 `set_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
@@ -78,6 +77,17 @@
 -----|-----|-----
 `id`|integer|not null, primary key
 `correctness_count`|integer|not null
+`card_id`|integer|not null, indexed unique with `studier_id`, foreign key
+`studier_id`|integer|not null, indexed unique with `set_id`, foreign key
+* `card_id` references `cards`
+* `studier_id` references `users`
+* index on `[:card_id, :studier_id], unique: true`
+
+## `card_stars`
+**column name**|**data type**|**details**
+-----|-----|-----
+`id`|integer|not null, primary key
+`starred`|boolean|not null
 `card_id`|integer|not null, indexed unique with `studier_id`, foreign key
 `studier_id`|integer|not null, indexed unique with `set_id`, foreign key
 * `card_id` references `cards`
