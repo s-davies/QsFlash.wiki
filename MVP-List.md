@@ -20,8 +20,8 @@ QsFlash, a Quizlet clone, is a study application that enables users to create vi
 **4. Study flashcards**
 * a user can flip through a flashcard set, and the set will remember their progress
 * a user can view all their most recently studied sets, including sets they made and sets they studied that were made by other users
-* a user can use an interactive testing tool that tracks which cards the user has mastered
 * a user can rate a flashcard set
+* Bonus: a user can use an interactive testing tool that tracks which cards the user has mastered
 
 **5. Create/Edit/Delete folders for a user's flashcard sets**
 * a user can organize their flashcard sets into folders
