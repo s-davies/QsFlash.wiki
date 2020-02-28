@@ -96,6 +96,7 @@ The following routes, defined in `App`, will render components below `NavBar`:
     * `CardFormItem`
 * `/:setId/flash-cards`
   * `SetHome`
+    * `SetRatingForm`
     * `FlashFlip`
       * `KeyboardShortcuts`
     * `SetInfo`
