@@ -2,13 +2,13 @@
 QsFlash, a Quizlet clone, is a study application that enables users to create virtual flashcards and access other users' flashcard sets. Through the use of interactive learning games and peer-to-peer collaboration, QsFlash provides an easy and convenient replacement for the old-fashioned paper flashcard.
 
 ## Required
-**1. Host site on Heroku**
+**1. Host site on Heroku (03/02/20)**
 
-**2. Create/Edit/Delete user (student or teacher), login**
+**2. Create/Edit/Delete user (student or teacher), login (03/03/20 - 03/04/20)**
 * a user can sign up, sign in, and sign out
 * a user can edit their account settings (Bonus: night-mode setting)
 
-**3. Create/Edit/Delete new flashcard sets**
+**3. Create/Edit/Delete new flashcard sets (03/05/20 - 03/07/20)**
 * a user can create/edit/delete flashcard sets, composed of individual flashcards
 * a user can copy another user's flashcard set as a template to make their own set
 * a user can change visibility/editability of flashcards (public, private, certain classes only, password protected)
@@ -17,20 +17,21 @@ QsFlash, a Quizlet clone, is a study application that enables users to create vi
 * Bonus: the definition field of a flashcard form can dynamically suggest an appropriate definition for the provided term
 * Bonus: the image upload of a flashcard form can search all images on the site and suggest an appropriate image for the provided term
 
-**4. Study flashcards**
+**4. Study flashcards (03/08/20 - 03/10/20)**
 * a user can flip through a flashcard set, and the set will remember their progress
 * a user can view all their most recently studied sets, including sets they made and sets they studied that were made by other users
 * a user can rate a flashcard set
 * Bonus: a user can use an interactive testing tool that tracks which cards the user has mastered
 
-**5. Create/Edit/Delete folders for a user's flashcard sets**
-* a user can organize their flashcard sets into folders
+**5. Create/Edit/Delete folders for a user's flashcard sets (03/11/20 - 03/12/20)**
+* a user can create/edit/delete folders
+* a user can add multiple sets to a folder
 
-**6. Search flashcards**
+**6. Search flashcards (03/13/20 - 03/14/20)**
 * a user can search all public flashcard sets by name
 * search results can be sorted and filtered (most recent, most studied, etc.)
 
-**7. Production README**
+**7. Production README (03/15/20)**
 
 ## Bonus
 
