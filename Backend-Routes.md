@@ -1,4 +1,4 @@
-# Backend Routes (Not Finished)
+# Backend Routes
 
 ## HTML
 * `GET /StaticPagesController#root`
@@ -15,22 +15,53 @@
 * `DELETE /api/session` - log out
 
 ### `sets`
+* `GET /api/sets` - gets all sets to display in a list
 * `GET /api/sets/:id` - gets set info to display on user pages and in `SetItem` components
 * `POST /api/sets` - create set
 * `PATCH /api/sets/:id` - edit set
 * `DELETE /api/sets/:id` - delete set
 
 ### `set_studies`
-* `GET /api/set_studies/:id` - gets study progress to show user
-* `POST /api/set_studies` - study (follow) a set
-* `PATCH /api/set_studies/:id` - edit progress
+* `GET /api/sets/:set_id/set_studies/` - get all sets that a user has studied and display it in a list
+* `GET /api/sets/:set_id/set_studies/:id` - gets study progress to show user
+* `POST /api/sets/:set_id/set_studies` - study (follow) a set
+* `PATCH /api/sets/:set_id/set_studies/:id` - edit progress
 
 ### `ratings`
+* `GET /api/sets/:set_id/ratings` - show aggregate rating to a user
+* `POST /api/sets/:set_id/ratings` - create a rating for a set
+* `PATCH /api/sets/:set_id/ratings/:id` - update a rating for a set
 
 ### `cards`
+* `GET /api/cards` - get all cards to display in list
+* `GET /api/cards/:id` - get card to display when studying
+* `POST /api/cards` - create card
+* `PATCH /api/cards/:id` - edit card
+* `DELETE /api/cards/:id` - delete card
+
 ### `card_studies`
+* `GET /api/cards/:card_id/card_studies/:id` - get correctness count for a card to show to user
+* `POST /api/cards/:card_id/card_studies` - create a card study to keep track of card mastery
+* `PATCH /api/cards/:card_id/card_studies/:id` - edit correctness count for a card
+
+### `card_stars`
+* `GET /api/cards/:card_id/card_stars` - get all the cards that a user starred
+* `POST /api/cards/:card_id/card_stars` - star a card
+* `PATCH /api/cards/:card_id/card_stars/:id` - edit card's starred status
+
 ### `folders`
+* `GET /api/folders` - get all folders to display in list
+* `GET /api/folders/:id` - get folder to display in folder header
+* `POST /api/folders` - create folder
+* `PATCH /api/folders/:id` - edit folder title and description
+* `DELETE /api/folders/:id` - delete folder
+
 ### `folder_sets`
+* `GET /api/folders/:folder_id/folder_sets` - get all sets in a folder to show in list
+* `POST /api/folders/:folder_id/folder_sets` - create a card study to keep track of card mastery
+* `PATCH /api/folders/:folder_id/folder_sets/:id` - edit correctness count for a card
+* `DELETE /api/folder_sets/:id` - remove a set from a folder
+
 ### `classes`
 ### `class_memberships`
 ### `schools`
