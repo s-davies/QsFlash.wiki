@@ -79,16 +79,42 @@ The following routes, defined in `App`, will render components below `NavBar`:
     * `ClassForm`
     * `ClassItem`
 * `/create-set`
-  * `SetForm`
+  * `SetFormWrapper`
+    * `SetForm`
+    * `SetOptions`
+      * `ImportDataForm`
+      * `OptionsForm`
+      * `KeyboardShortcuts`
+    * `CardFormItem`
 * `/:setId/edit`
-  * `SetForm`
+  * `SetFormWrapper`
+    * `SetForm`
+    * `SetOptions`
+      * `ImportDataForm`
+      * `OptionsForm`
+      * `KeyboardShortcuts`
+    * `CardFormItem`
 * `/:setId/flash-cards`
-  * `SetStudyPage`
+  * `SetHome`
+    * `FlashFlip`
+      * `KeyboardShortcuts`
+    * `SetInfo`
+    * `FilterSearch`
+    * `CardItem`
 * `/:setId/flashcards`
   * `FlashCards`
+    * `ProgressSidebar`
+      * `FlashCardOptions`
+    * `FlashFlip`
+      * `KeyboardShortcuts`
 * `/:setId/learn`
   * `Learn`
+    * `ProgressSidebar`
+      * `FlashCardOptions`
+    * `LearnGame`
 * `/subject`
   * `SearchSplash`
 * `/subject/:searchTerm`
   * `Search`
+    * `SearchFilterSidebar`
+    * `ExtraLargeSetItem`
