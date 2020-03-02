@@ -30,7 +30,6 @@
 `editability`|string|not null
 `view_password_digest`|string|allows users with password to view set
 `edit_password_digest`|string|allows users with password to edit set
-`progress`|integer|not null
 `owner_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
