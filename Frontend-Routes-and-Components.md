@@ -6,6 +6,7 @@ The components are organized as follows:
   * `App`
     * `NavBar`
       * `SessionForm`
+      * `SearchForm`
     * `MainComponent`
 
 The following routes, defined in `App`, will render components below `NavBar`:
@@ -55,29 +56,6 @@ The following routes, defined in `App`, will render components below `NavBar`:
     * `FolderHeader`
     * `FilterSearch`
     * `LargeSetItem`
-* `/:username/classes`
-  * `Classes`
-    * `Sidebar`
-    * `UserHeader`
-    * `FilterSearch`
-    * `SmallSetItem`
-* `/class/:id`
-  * `ClassSets`
-    * `Sidebar`
-    * `ClassHeader`
-    * `FilterSearch`
-    * `LargeSetItem`
-* `/class/:id/members`
-  * `ClassMembers`
-    * `Sidebar`
-    * `ClassHeader`
-    * `FilterSearch`
-    * `UserItem`
-* `/add-class`
-  * `AddClass`
-    * `FilterSearch`
-    * `ClassForm`
-    * `ClassItem`
 * `/create-set`
   * `SetFormWrapper`
     * `SetForm`
@@ -113,9 +91,49 @@ The following routes, defined in `App`, will render components below `NavBar`:
     * `ProgressSidebar`
       * `FlashCardOptions`
     * `LearnGame`
+* `/:setId/spell`
+  * `Spell`
+    * `ProgressSidebar`
+      * `FlashCardOptions`
+    * `SpellGame`
+* `/:setId/spell`
+  * `Spell`
+    * `ProgressSidebar`
+      * `FlashCardOptions`
+    * `SpellGame`
+* `/:setId/match`
+  * `Match`
+    * `ProgressSidebar`
+      * `FlashCardOptions`
+    * `MatchGame`
 * `/subject`
   * `SearchSplash`
 * `/subject/:searchTerm`
   * `Search`
     * `SearchFilterSidebar`
     * `ExtraLargeSetItem`
+
+## Bonus:
+* `/:username/classes`
+  * `Classes`
+    * `Sidebar`
+    * `UserHeader`
+    * `FilterSearch`
+    * `SmallSetItem`
+* `/class/:id`
+  * `ClassSets`
+    * `Sidebar`
+    * `ClassHeader`
+    * `FilterSearch`
+    * `LargeSetItem`
+* `/class/:id/members`
+  * `ClassMembers`
+    * `Sidebar`
+    * `ClassHeader`
+    * `FilterSearch`
+    * `UserItem`
+* `/add-class`
+  * `AddClass`
+    * `FilterSearch`
+    * `ClassForm`
+    * `ClassItem`
