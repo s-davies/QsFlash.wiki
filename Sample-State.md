@@ -6,7 +6,7 @@
     users: {
       1: {
         id: 1,
-        username: "test_user1",
+        username: "test user1",
         email: "test@gmail.com",
         accountType: "teacher",
         statusLevel: "plus",
@@ -17,7 +17,7 @@
     sets: {
       1: {
         id: 1,
-        title: "test_set_1",
+        title: "test set 1",
         description: "a test set",
         visibility: "certain classes",
         editability: "just me",
@@ -45,17 +45,25 @@
     cards: {
       1: {
         id: 1,
-        term: "test_card_1",
+        term: "test card 1",
         definition: "this is a test term",
         order: 1,
-        starred: true,
         setId: 1
       }
     },
     cardStudies: {
       1: {
         id: 1,
-        correctness_count: -1,
+        correctnessCount: -1,
+        masteryCount: 1,
+        cardId: 1,
+        studierId: 1,       
+      }
+    },
+    cardStars: {
+      1: {
+        id: 1,
+        starred: true,
         cardId: 1,
         studierId: 1,       
       }
