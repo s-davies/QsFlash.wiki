@@ -22,7 +22,6 @@
 * `DELETE /api/sets/:id` - delete set
 
 ### `set_studies`
-* `GET /api/sets/:set_id/set_studies/` - get all sets that a user has studied and display it in a list
 * `GET /api/sets/:set_id/set_studies/:id` - gets study progress to show user
 * `POST /api/sets/:set_id/set_studies` - study (follow) a set
 * `PATCH /api/sets/:set_id/set_studies/:id` - edit progress
@@ -40,12 +39,11 @@
 * `DELETE /api/cards/:id` - delete card
 
 ### `card_studies`
-* `GET /api/cards/:card_id/card_studies/:id` - get correctness count for a card to show to user
+* `GET /api/cards/:card_id/card_studies/:id` - get correctness count and mastery count for a card to show to user
 * `POST /api/cards/:card_id/card_studies` - create a card study to keep track of card mastery
 * `PATCH /api/cards/:card_id/card_studies/:id` - edit correctness count for a card
 
 ### `card_stars`
-* `GET /api/cards/:card_id/card_stars` - get all the cards that a user starred
 * `POST /api/cards/:card_id/card_stars` - star a card
 * `PATCH /api/cards/:card_id/card_stars/:id` - edit card's starred status
 
@@ -57,11 +55,11 @@
 * `DELETE /api/folders/:id` - delete folder
 
 ### `folder_sets`
-* `GET /api/folders/:folder_id/folder_sets` - get all sets in a folder to show in list
 * `POST /api/folders/:folder_id/folder_sets` - create a card study to keep track of card mastery
 * `PATCH /api/folders/:folder_id/folder_sets/:id` - edit correctness count for a card
 * `DELETE /api/folder_sets/:id` - remove a set from a folder
 
+## Bonus
 ### `classes`
 * `GET /api/classes` - get all classes to display in list (filtered by data/params)
 * `GET /api/classes/:id` - get class to display in class header
@@ -70,7 +68,6 @@
 * `DELETE /api/classes/:id` - delete class
 
 ### `class_memberships`
-* `GET /api/classes/:class_id/class_memberships` - display all classes for a user in a list
 * `POST /api/classes/:class_id/class_memberships` - add a user to a class
 * `DELETE /api/class_memberships/:id` - remove a user from a class
 
