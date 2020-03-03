@@ -20,7 +20,7 @@
 * index on `session_token, unique true`
 * index on `school_id`
 
-## `sets`
+## `decks`
 **column name**|**data type**|**details**
 -----|-----|-----
 `id`|integer|not null, primary key
@@ -28,35 +28,35 @@
 `description`|string|not null
 `visibility`|string|not null
 `editability`|string|not null
-`view_password_digest`|string|allows users with password to view set
-`edit_password_digest`|string|allows users with password to edit set
+`view_password_digest`|string|allows users with password to view deck
+`edit_password_digest`|string|allows users with password to edit deck
 `owner_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
 * `owner_id` references `users`
 * index on `owner_id`
 
-## `set_studies`
+## `deck_studies`
 **column name**|**data type**|**details**
 -----|-----|-----
 `id`|integer|not null, primary key
 `progress`|integer|not null
-`set_id`|integer|not null, indexed unique with `studier_id`, foreign key
-`studier_id`|integer|not null, indexed unique with `set_id`, foreign key
-* `set_id` references `sets`
+`deck_id`|integer|not null, indexed unique with `studier_id`, foreign key
+`studier_id`|integer|not null, indexed unique with `deck_id`, foreign key
+* `deck_id` references `sets`
 * `studier_id` references `users`
-* index on `[:set_id, :studier_id], unique: true`
+* index on `[:deck_id, :studier_id], unique: true`
 
 ## `ratings`
 **column name**|**data type**|**details**
 -----|-----|-----
 `id`|integer|not null, primary key
 `value`|integer|not null
-`set_id`|integer|not null, indexed unique with `rater_id`, foreign key
-`rater_id`|integer|not null, indexed unique with `set_id`, foreign key
-* `set_id` references `sets`
+`deck_id`|integer|not null, indexed unique with `rater_id`, foreign key
+`rater_id`|integer|not null, indexed unique with `deck_id`, foreign key
+* `deck_id` references `decks`
 * `rater_id` references `users`
-* index on `[:set_id, :rater_id], unique: true`
+* index on `[:deck_id, :rater_id], unique: true`
 
 ## `cards`
 **column name**|**data type**|**details**
@@ -65,11 +65,11 @@
 `term`|text|not null
 `definition`|text|not null
 `order`|integer|not null
-`set_id`|integer|not null, indexed, foreign key
+`deck_id`|integer|not null, indexed, foreign key
 `created_at`|datetime|not null
 `updated_at`|datetime|not null
-* `set_id` references `sets`
-* index on `set_id`
+* `deck_id` references `decks`
+* index on `deck_id`
 
 ## `card_studies`
 **column name**|**data type**|**details**
@@ -78,7 +78,7 @@
 `correctness_count`|integer|not null
 `mastery_count`|integer|not null
 `card_id`|integer|not null, indexed unique with `studier_id`, foreign key
-`studier_id`|integer|not null, indexed unique with `set_id`, foreign key
+`studier_id`|integer|not null, indexed unique with `card_id`, foreign key
 * `card_id` references `cards`
 * `studier_id` references `users`
 * index on `[:card_id, :studier_id], unique: true`
@@ -89,7 +89,7 @@
 `id`|integer|not null, primary key
 `starred`|boolean|not null
 `card_id`|integer|not null, indexed unique with `studier_id`, foreign key
-`studier_id`|integer|not null, indexed unique with `set_id`, foreign key
+`studier_id`|integer|not null, indexed unique with `card_id`, foreign key
 * `card_id` references `cards`
 * `studier_id` references `users`
 * index on `[:card_id, :studier_id], unique: true`
@@ -110,11 +110,11 @@
 **column name**|**data type**|**details**
 -----|-----|-----
 `id`|integer|not null, primary key
-`set_id`|integer|not null, indexed unique with `folder_id`, foreign key
-`folder_id`|integer|not null, indexed unique with `set_id`, foreign key
-* `set_id` references `sets`
+`deck_id`|integer|not null, indexed unique with `folder_id`, foreign key
+`folder_id`|integer|not null, indexed unique with `deck_id`, foreign key
+* `deck_id` references `decks`
 * `folder_id` references `folders`
-* index on `[:set_id, :folder_id], unique: true`
+* index on `[:deck_id, :folder_id], unique: true`
 
 ## `classes`
 **column name**|**data type**|**details**
