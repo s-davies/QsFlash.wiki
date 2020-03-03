@@ -96,11 +96,6 @@ The following routes, defined in `App`, will render components below `NavBar`:
     * `ProgressSidebar`
       * `FlashCardOptions`
     * `SpellGame`
-* `/:setId/spell`
-  * `Spell`
-    * `ProgressSidebar`
-      * `FlashCardOptions`
-    * `SpellGame`
 * `/:setId/match`
   * `Match`
     * `ProgressSidebar`
