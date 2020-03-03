@@ -14,7 +14,7 @@
         schoolId: 1        
       }
     },
-    sets: {
+    decks: {
       1: {
         id: 1,
         title: "test set 1",
@@ -26,11 +26,11 @@
         updatedAt: 20190907120001       
       }
     },
-    setStudies: {
+    deckStudies: {
       1: {
         id: 1,
         progress: 10,
-        setId: 1,
+        deckId: 1,
         studierId: 1,       
       }
     },
@@ -39,7 +39,7 @@
         id: 1,
         value: 5,
         raterId: 1,
-        setId: 1     
+        deckId: 1     
       }
     },
     cards: {
@@ -48,7 +48,7 @@
         term: "test card 1",
         definition: "this is a test term",
         order: 1,
-        setId: 1
+        deckId: 1
       }
     },
     cardStudies: {
@@ -79,7 +79,7 @@
     folder_sets: {
       1: {
         id: 1,
-        setId: 1,
+        deckId: 1,
         folderId: 1    
       }
     },
@@ -115,7 +115,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    setForm: ["Sets must have at least two cards"],
+    deckForm: ["Sets must have at least two cards"],
     cardForm: ["Term cannot be blank"],
     folderForm: ["Title cannot be blank"],
     classForm: ["Class name cannot be blank"],
