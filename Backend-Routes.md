@@ -23,13 +23,13 @@
 
 ### `set_studies`
 * `GET /api/sets/:set_id/set_studies/:id` - gets study progress to show user
-* `POST /api/sets/:set_id/set_studies` - study (follow) a set
-* `PATCH /api/sets/:set_id/set_studies/:id` - edit progress
+* `POST /api/set_studies` - study (follow) a set
+* `PATCH /api/set_studies/:id` - edit progress
 
 ### `ratings`
 * `GET /api/sets/:set_id/ratings` - show aggregate rating to a user
-* `POST /api/sets/:set_id/ratings` - create a rating for a set
-* `PATCH /api/sets/:set_id/ratings/:id` - update a rating for a set
+* `POST /api/ratings` - create a rating for a set
+* `PATCH /api/ratings/:id` - update a rating for a set
 
 ### `cards`
 * `GET /api/cards` - get all cards to display in list (filtered by data/params)
@@ -40,12 +40,12 @@
 
 ### `card_studies`
 * `GET /api/cards/:card_id/card_studies/:id` - get correctness count and mastery count for a card to show to user
-* `POST /api/cards/:card_id/card_studies` - create a card study to keep track of card mastery
-* `PATCH /api/cards/:card_id/card_studies/:id` - edit correctness count for a card
+* `POST /api/card_studies` - create a card study to keep track of card mastery
+* `PATCH /api/card_studies/:id` - edit correctness count for a card
 
 ### `card_stars`
-* `POST /api/cards/:card_id/card_stars` - star a card
-* `PATCH /api/cards/:card_id/card_stars/:id` - edit card's starred status
+* `POST /api/card_stars` - star a card
+* `PATCH /api/card_stars/:id` - edit card's starred status
 
 ### `folders`
 * `GET /api/folders` - get all folders to display in list (filtered by data/params)
@@ -55,8 +55,8 @@
 * `DELETE /api/folders/:id` - delete folder
 
 ### `folder_sets`
-* `POST /api/folders/:folder_id/folder_sets` - create a card study to keep track of card mastery
-* `PATCH /api/folders/:folder_id/folder_sets/:id` - edit correctness count for a card
+* `POST /api/folder_sets` - create a card study to keep track of card mastery
+* `PATCH /api/folder_sets/:id` - edit correctness count for a card
 * `DELETE /api/folder_sets/:id` - remove a set from a folder
 
 ## Bonus
@@ -68,7 +68,7 @@
 * `DELETE /api/classes/:id` - delete class
 
 ### `class_memberships`
-* `POST /api/classes/:class_id/class_memberships` - add a user to a class
+* `POST /api/class_memberships` - add a user to a class
 * `DELETE /api/class_memberships/:id` - remove a user from a class
 
 ### `schools`
