@@ -2,7 +2,7 @@ Welcome to the QsFlash ([Quizlet](https://quizlet.com/) Clone) wiki!
 
 # QsFlash Design Documents
 
-[QsFlash Live Site](https://github.com/s-davies/QsFlash/wiki/)
+[QsFlash Live Site](https://qsflash.herokuapp.com/)
 
 * [MVP List](https://github.com/s-davies/QsFlash/wiki/MVP-List)
 * [Database Schema](https://github.com/s-davies/QsFlash/wiki/Database-Schema)
